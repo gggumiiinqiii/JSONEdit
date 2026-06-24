@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(Get-ChildItem D:\\\\JSONEdit -Recurse -File | Where-Object { $_.FullName -notmatch 'node_modules|dist|\\\\.git' } | ForEach-Object { $_.FullName.Replace\\('D:\\\\JSONEdit\\\\', ''\\) } | Sort-Object)"
+    ]
+  }
+}

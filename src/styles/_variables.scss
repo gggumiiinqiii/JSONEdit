@@ -1,0 +1,13 @@
+// 颜色变量
+:root {
+  --app-header-height: 50px;
+  --app-tabs-height: 42px;
+  --border-color: #dcdfe6;
+  --bg-color: #f5f7fa;
+}
+
+// 暗黑模式
+html.dark {
+  --border-color: #4c4d4f;
+  --bg-color: #1e1e1e;
+}
